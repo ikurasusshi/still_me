@@ -8,10 +8,13 @@
   },
   "dependencies": {
     "@hono/node-server": "^1.19.9",
+    "@prisma/client": "^7.3.0",
+    "dotenv": "^17.2.4",
     "hono": "^4.11.8"
   },
   "devDependencies": {
     "@types/node": "^20.11.17",
+    "prisma": "^7.3.0",
     "tsx": "^4.7.1",
     "typescript": "^5.8.3"
   }
